@@ -1,7 +1,7 @@
 *.o
 *.d
-build/
-.claude
+/build/
+/.claude/
 *.pch
 *.gch
-build-clang
+/build-clang/
