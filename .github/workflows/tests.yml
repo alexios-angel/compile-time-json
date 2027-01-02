@@ -10,7 +10,7 @@ jobs:
     name: "GCC ${{ matrix.gcc }} (C++${{ matrix.standard }})"
     runs-on: ubuntu-24.04
     steps:
-      - run: sudo apt-get install g++-${{ matrix.gcc }}
+      - run: sudo apt-get update && sudo apt-get install -y g++-${{ matrix.gcc }}
       - uses: actions/checkout@v4
         with:
           submodules: recursive
